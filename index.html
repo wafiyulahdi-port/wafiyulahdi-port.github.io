@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M. Wafiyul Ahdi portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a business and market analyst, with a profile photo, project case studies illustrated with simple charts and flow diagrams, an experience timeline, publications, skills and contact links. Readers can switch the text between English and Indonesian. Soft neutral page in warm greys with dusty blue and clay accents and sans-serif type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#1b1a18);--ink:light-dark(#2b2a27,#ece9e4);--mute:light-dark(#6b6862,#aaa59d);--red:light-dark(#a8664d,#dca58f);--blue:light-dark(#4f6a84,#a3bbd0);--pale:light-dark(#f1eee9,#252320);--line:light-dark(#e2ded7,#36332f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px}
+a{color:var(--blue)}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:68ch;margin:0 0 28px}
+html.id .en,html:not(.id) .id{display:none!important}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-size:18px;margin-right:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:var(--ink);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--red)}
+#lang{font:600 14px "Plus Jakarta Sans",system-ui,sans-serif;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:22px;padding:0 16px;min-height:44px;cursor:pointer}
+#lang:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <b>M. Wafiyul Ahdi</b>
+  <div class="links">
+    <a href="#projects"><span class="en">Projects</span><span class="id">Proyek</span></a>
+    <a href="#experience"><span class="en">Experience</span><span class="id">Pengalaman</span></a>
+    <a href="#research"><span class="en">Research</span><span class="id">Riset</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="id">Kontak</span></a>
+  </div>
+  <button id="lang" type="button" aria-label="Switch language">EN · <span style="opacity:.5">ID</span></button>
+</div></nav>
+
+<style>
+.hero{background:var(--pale)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin:6px 0 14px}
+.hero .role{color:var(--red);font-weight:600;font-size:18px}
+.hero p{max-width:58ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:24px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
+.btn.main{background:var(--blue);color:var(--bg)}
+.btn.alt{color:var(--blue)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:var(--mute);margin:0;padding:0;list-style:none}
+.facts b{color:var(--ink)}
+.photo{position:relative;justify-self:center;width:min(100%,460px)}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--blue);border-radius:6px}
+.photo img{position:relative;border-radius:6px;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.photo figcaption{position:relative;margin-top:30px;font-size:14px;color:var(--mute);text-align:right}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.photo{width:min(78%,360px);order:-1}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <div class="role"><span class="en">Business Analyst · Market &amp; Commercial Analytics</span><span class="id">Business Analyst · Analitik Pasar &amp; Komersial</span></div>
+    <h1>M. Wafiyul Ahdi</h1>
+    <p class="en">I turn market data, competitor research and forecasts into decisions that leadership can act on. For more than four years I have worked across cosmetics, a digital agency and e-commerce, and today I report to the GM, CMO, CEO and Owner of Azarine Cosmetics.</p>
+    <p class="id">Saya mengubah data pasar, riset kompetitor, dan forecast menjadi keputusan yang bisa langsung dijalankan manajemen. Lebih dari empat tahun saya bekerja di industri kosmetik, agensi digital, dan e-commerce, dan kini melapor ke GM, CMO, CEO, serta Owner Azarine Cosmetics.</p>
+    <div class="btns">
+      <a class="btn main" href="assets/CV-Wafiyul-Ahdi.pdf" target="_blank" rel="noopener"><span class="en">View CV (PDF)</span><span class="id">Lihat CV (PDF)</span></a>
+      <a class="btn alt" href="https://www.linkedin.com/in/wafiyul-ahdi-4499311a4" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn alt" href="https://github.com/wafiyulahdi-port" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <ul class="facts">
+      <li><b>4+</b> <span class="en">years in analysis</span><span class="id">tahun di bidang analisis</span></li>
+      <li><b>Surabaya</b>, <span class="en">East Java</span><span class="id">Jawa Timur</span></li>
+      <li><b>EN · ID · MY</b> <span class="en">languages</span><span class="id">bahasa</span></li>
+    </ul>
+  </div>
+  <figure class="photo" style="margin:0">
+    <img src="assets/profile.jpg" alt="Portrait of M. Wafiyul Ahdi" width="640" height="640">
+  </figure>
+</div></header>
+
+<style>
+#projects .note{font-size:14px;color:var(--mute);margin:-14px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.card .vis{background:var(--pale);padding:18px 18px 10px;color:var(--ink)}
+.card .vis svg{width:100%;height:auto;font:13px "Plus Jakarta Sans",system-ui,sans-serif}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-size:14px;color:var(--blue);font-weight:600}
+.card p{margin:0;font-size:16px}
+.big{display:flex;gap:22px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.big div{font-size:14px;color:var(--mute);line-height:1.3}
+.big strong{display:block;font-size:28px;color:var(--red);line-height:1.1}
+.group{font-size:22px;margin:40px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.group:first-of-type{margin-top:0}
+svg .a{fill:var(--blue)}svg .r{fill:var(--red)}svg .k{fill:var(--ink)}svg .m{fill:var(--mute)}svg .l{stroke:var(--line)}
+svg .sa{stroke:var(--blue)}svg .sr{stroke:var(--red)}svg .bg{fill:var(--bg)}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2><span class="en">Selected projects</span><span class="id">Proyek pilihan</span></h2>
+  <p class="lead en">Case studies from three companies, each written as the problem, what I did and the result.</p>
+  <p class="lead id">Studi kasus dari tiga perusahaan, masing-masing ditulis sebagai masalah, apa yang saya lakukan, dan hasilnya.</p>
+  <p class="note"><span class="en">Visuals are illustrations. Company and client data stay confidential.</span><span class="id">Visual berupa ilustrasi. Data perusahaan dan klien tetap rahasia.</span></p>
+
+  <h3 class="group">Azarine Cosmetics · 2026</h3>
+  <div class="grid">
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Forecast line with a confidence band above shrinking stock-out bars">
+        <path class="l" d="M30 150H390" stroke-width="1"/>
+        <path d="M230 95 L270 80 L310 86 L350 70 L390 64 L390 104 L350 108 L310 122 L270 114 L230 112Z" class="r" opacity=".14"/>
+        <polyline points="30,120 70,105 110,118 150,96 190,104 230,100" fill="none" class="sa" stroke-width="3"/>
+        <polyline points="230,100 270,96 310,104 350,89 390,84" fill="none" class="sr" stroke-width="3" stroke-dasharray="7 6"/>
+        <rect x="44" y="160" width="40" height="40" class="r" opacity=".85"/><rect x="134" y="172" width="40" height="28" class="r" opacity=".7"/>
+        <rect x="224" y="183" width="40" height="17" class="r" opacity=".55"/><rect x="314" y="194" width="40" height="6" class="r" opacity=".45"/>
+        <text x="40" y="92" class="a">Actual sales</text><text x="300" y="58" class="r">Forecast</text>
+        <text x="96" y="196" class="m" font-size="12">Q1</text><text x="186" y="196" class="m" font-size="12">Q2</text><text x="276" y="196" class="m" font-size="12">Q3</text><text x="366" y="196" class="m" font-size="12">Q4</text>
+        <text x="30" y="20" class="k" font-weight="600">Stock-out value by quarter</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Demand forecasting</span><span class="id">Forecast permintaan</span></span>
+        <h3><span class="en">Fewer stock-outs across every channel</span><span class="id">Stock-out turun di semua channel</span></h3>
+        <p class="en">Stock-outs were costing sales every quarter. I built SKU-level demand forecasts across e-commerce, Modern Trade and General Trade and fed them into replenishment planning.</p>
+        <p class="id">Stock-out menggerus penjualan setiap kuartal. Saya membangun forecast permintaan per SKU di e-commerce, Modern Trade, dan General Trade, lalu memakainya untuk perencanaan stok.</p>
+        <div class="big"><div><strong>~85%</strong><span class="en">lower stock-out value, Q1 to Q4 2026</span><span class="id">nilai stock-out lebih rendah, Q1–Q4 2026</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Two by two product portfolio matrix">
+        <rect x="60" y="20" width="160" height="80" class="a" opacity=".16"/><rect x="220" y="20" width="160" height="80" class="a" opacity=".32"/>
+        <rect x="60" y="100" width="160" height="80" class="r" opacity=".12"/><rect x="220" y="100" width="160" height="80" class="a" opacity=".08"/>
+        <text x="70" y="40" class="k">Push</text><text x="230" y="40" class="k" font-weight="600">Double down</text>
+        <text x="70" y="120" class="k">Drop or GWP</text><text x="230" y="120" class="k">Reposition</text>
+        <circle cx="300" cy="74" r="16" class="a"/><circle cx="150" cy="70" r="10" class="a" opacity=".7"/><circle cx="270" cy="150" r="12" class="a" opacity=".6"/><circle cx="110" cy="150" r="8" class="r" opacity=".7"/><circle cx="340" cy="78" r="9" class="a" opacity=".8"/>
+        <path d="M150 70 Q220 40 284 70" fill="none" class="sr" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="20" y="104" class="m" font-size="12" transform="rotate(-90 20 104)" text-anchor="middle">Growth</text>
+        <text x="220" y="202" class="m" font-size="12" text-anchor="middle">Margin and fit</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Portfolio strategy</span><span class="id">Strategi portofolio</span></span>
+        <h3><span class="en">Knowing which products to push, double down on or drop</span><span class="id">Tahu produk mana yang di-push, digandakan, atau dilepas</span></h3>
+        <p class="en">Budget was spread evenly across products with very different potential. I built a portfolio framework that sorts every SKU by growth and margin, then reworked the message and spend for the winners.</p>
+        <p class="id">Budget dibagi rata ke produk dengan potensi yang sangat berbeda. Saya membuat framework portofolio yang memetakan setiap SKU berdasarkan growth dan margin, lalu mengubah pesan dan spend untuk produk unggulan.</p>
+        <div class="big"><div><strong>+500%</strong><span class="en">sales of one lip SKU in Q2</span><span class="id">penjualan satu SKU lip di Q2</span></div><div><strong>1.5 → 17</strong><span class="en">ROAS of another lip SKU by Q3</span><span class="id">ROAS SKU lip lain di Q3</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Bar showing marketing spend ratio falling from 75 to 65 percent">
+        <text x="20" y="34" class="k" font-weight="600">Marketing spend ratio</text>
+        <text x="20" y="80" class="m">Before</text><rect x="90" y="62" width="225" height="28" class="m" opacity=".45"/><text x="322" y="82" class="k">~75%</text>
+        <text x="20" y="130" class="m">After</text><rect x="90" y="112" width="195" height="28" class="a"/><text x="292" y="132" class="a" font-weight="600">~65%</text>
+        <path d="M285 150 V170 H315 V150" fill="none" class="sr" stroke-width="2"/><text x="250" y="190" class="r">10 pts saved</text>
+        <text x="20" y="190" class="m" font-size="12">Growth held steady</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Marketing finance</span><span class="id">Finansial marketing</span></span>
+        <h3><span class="en">Growth that stays healthy</span><span class="id">Growth yang tetap sehat</span></h3>
+        <p class="en">Spend was rising faster than revenue. I built a marketing financial model that tracks spend against revenue by channel, and used it to steer the acne segment strategy.</p>
+        <p class="id">Spend naik lebih cepat dari revenue. Saya membangun model finansial marketing yang memantau spend terhadap revenue per channel, dan memakainya untuk mengarahkan strategi segmen acne.</p>
+        <div class="big"><div><strong>75% → 65%</strong><span class="en">marketing spend ratio</span><span class="id">rasio spend marketing</span></div><div><strong>+21%</strong><span class="en">acne segment, year on year</span><span class="id">segmen acne, year on year</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Grouped bars of new and existing buyers, Q3 indexed to Q2">
+        <text x="20" y="24" class="k" font-weight="600">Shopee buyers, Q2 = 100</text>
+        <path class="l" d="M40 180H380"/>
+        <rect x="80" y="137" width="50" height="43" class="m" opacity=".45"/><rect x="134" y="105" width="50" height="75" class="a"/>
+        <rect x="230" y="137" width="50" height="43" class="m" opacity=".45"/><rect x="284" y="88" width="50" height="92" class="r"/>
+        <text x="146" y="98" class="a" font-weight="600">174</text><text x="296" y="81" class="r" font-weight="600">214</text>
+        <text x="94" y="132" class="m" font-size="12">100</text><text x="244" y="132" class="m" font-size="12">100</text>
+        <text x="96" y="200" class="k">Existing</text><text x="262" y="200" class="k">New</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Project lead</span><span class="id">Memimpin proyek</span></span>
+        <h3><span class="en">New-buyer acquisition on Shopee</span><span class="id">Akuisisi pembeli baru di Shopee</span></h3>
+        <p class="en">I led a cross-functional project with the Shopee e-commerce and advertising team to win new buyers. The new audience strategy lifted retention as well.</p>
+        <p class="id">Saya memimpin proyek lintas fungsi bersama tim e-commerce dan advertiser Shopee untuk mendapatkan pembeli baru. Strategi audiens baru ini ternyata ikut menaikkan retensi.</p>
+        <div class="big"><div><strong>+114.4%</strong><span class="en">new buyers, Q2 to Q3</span><span class="id">pembeli baru, Q2–Q3</span></div><div><strong>+73.7%</strong><span class="en">existing buyers</span><span class="id">pembeli lama</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Hub of market and policy watch linked to five channels and markets">
+        <g class="sa" stroke-width="1.5"><path d="M200 105 L70 45"/><path d="M200 105 L330 45"/><path d="M200 105 L60 160"/><path d="M200 105 L340 160"/><path d="M200 105 L200 190"/></g>
+        <circle cx="200" cy="105" r="42" class="a"/><text x="200" y="100" class="bg" text-anchor="middle" font-weight="600">Market &amp;</text><text x="200" y="117" class="bg" text-anchor="middle" font-weight="600">policy watch</text>
+        <g class="k" text-anchor="middle"><rect x="18" y="28" width="104" height="30" rx="15" class="bg sa"/><text x="70" y="48">E-commerce</text>
+        <rect x="270" y="28" width="120" height="30" rx="15" class="bg sa"/><text x="330" y="48">Modern Trade</text>
+        <rect x="4" y="145" width="120" height="30" rx="15" class="bg sa"/><text x="64" y="165">General Trade</text>
+        <rect x="270" y="145" width="126" height="30" rx="15" class="bg sa"/><text x="333" y="165">Malaysia, Brunei</text>
+        <rect x="140" y="178" width="120" height="30" rx="15" class="bg sr"/><text x="200" y="198" class="r">Regulations</text></g>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Market intelligence</span><span class="id">Intelijen pasar</span></span>
+        <h3><span class="en">One view of every channel, competitor and rule</span><span class="id">Satu gambaran semua channel, kompetitor, dan aturan</span></h3>
+        <p class="en">As Business Analyst I cover all SKUs across e-commerce, Modern Trade, General Trade and export markets. I track competitors, assess how platform regulations affect us, and write the business case behind each proposal, including what to do with slow-moving stock before it expires.</p>
+        <p class="id">Sebagai Business Analyst saya memegang semua SKU di e-commerce, Modern Trade, General Trade, dan pasar ekspor. Saya memantau kompetitor, menilai dampak regulasi platform, dan menyusun business case di balik setiap proposal, termasuk nasib stok lambat sebelum kedaluwarsa.</p>
+        <div class="big"><div><strong>4</strong><span class="en">leadership audiences: GM, CMO, CEO, Owner</span><span class="id">level pimpinan: GM, CMO, CEO, Owner</span></div><div><strong>2</strong><span class="en">export markets: Malaysia, Brunei</span><span class="id">pasar ekspor: Malaysia, Brunei</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Three linked dashboard panels for marketing, warehouse and content">
+        <rect x="10" y="14" width="380" height="186" rx="8" class="bg l"/>
+        <rect x="10" y="14" width="380" height="26" rx="8" class="a" opacity=".9"/><text x="22" y="32" class="bg" font-weight="600">Weekly performance</text>
+        <text x="282" y="32" class="bg" font-size="12">Apps Script + AI</text>
+        <g><rect x="22" y="52" width="114" height="136" rx="6" class="a" opacity=".1"/><text x="32" y="72" class="k" font-size="12" font-weight="600">Marketing</text>
+          <polyline points="32,160 52,140 72,148 92,120 112,112 126,96" fill="none" class="sa" stroke-width="2.5"/><path class="l" d="M32 172H126"/></g>
+        <g><rect x="143" y="52" width="114" height="136" rx="6" class="a" opacity=".1"/><text x="153" y="72" class="k" font-size="12" font-weight="600">Warehouse</text>
+          <rect x="156" y="120" width="16" height="52" class="a" opacity=".55"/><rect x="178" y="104" width="16" height="68" class="a" opacity=".75"/><rect x="200" y="132" width="16" height="40" class="r" opacity=".8"/><rect x="222" y="96" width="16" height="76" class="a"/></g>
+        <g><rect x="264" y="52" width="114" height="136" rx="6" class="a" opacity=".1"/><text x="274" y="72" class="k" font-size="12" font-weight="600">Content</text>
+          <circle cx="321" cy="130" r="34" fill="none" class="sa" stroke-width="12" opacity=".35"/><path d="M321 96 A34 34 0 0 1 352 144" fill="none" class="sr" stroke-width="12"/></g>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Reporting systems</span><span class="id">Sistem pelaporan</span></span>
+        <h3><span class="en">One weekly view instead of a dozen spreadsheets</span><span class="id">Satu tampilan mingguan, bukan belasan spreadsheet</span></h3>
+        <p class="en">Teams pulled numbers by hand from many sources every week. I built integrated dashboards for marketing performance, warehouse and content, connected across divisions with Google Apps Script and AI, so meetings start from the same numbers.</p>
+        <p class="id">Setiap minggu tim menarik angka secara manual dari banyak sumber. Saya membangun dashboard terintegrasi untuk performa marketing, gudang, dan konten, yang terhubung antar divisi lewat Google Apps Script dan AI, sehingga setiap rapat berangkat dari angka yang sama.</p>
+        <div class="big"><div><strong>90%+</strong><span class="en">less time spent on reporting</span><span class="id">waktu reporting dihemat</span></div></div>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">Qoar Creative Agency · 2025</h3>
+  <div class="grid">
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Pipeline from social and marketplace sources to a strategy report">
+        <g class="k" font-size="12"><rect x="6" y="22" width="92" height="26" rx="4" class="bg sa"/><text x="16" y="40">Instagram</text>
+        <rect x="6" y="56" width="92" height="26" rx="4" class="bg sa"/><text x="16" y="74">TikTok, X</text>
+        <rect x="6" y="90" width="92" height="26" rx="4" class="bg sa"/><text x="16" y="108">YouTube</text>
+        <rect x="6" y="124" width="92" height="26" rx="4" class="bg sa"/><text x="16" y="142">Marketplaces</text></g>
+        <path d="M98 35 L130 86 M98 69 L130 86 M98 103 L130 86 M98 137 L130 86" class="sa" fill="none"/>
+        <rect x="130" y="66" width="70" height="40" rx="4" class="a"/><text x="165" y="91" class="bg" text-anchor="middle">Collect</text>
+        <path d="M200 86 H214" class="sa"/><rect x="214" y="66" width="78" height="40" rx="4" class="a" opacity=".8"/><text x="253" y="84" class="bg" text-anchor="middle" font-size="12">Clean and</text><text x="253" y="99" class="bg" text-anchor="middle" font-size="12">translate</text>
+        <path d="M292 86 H306" class="sa"/><rect x="306" y="66" width="88" height="40" rx="4" class="a" opacity=".65"/><text x="350" y="91" class="bg" text-anchor="middle">Sentiment</text>
+        <path d="M350 106 V140" class="sr" stroke-width="2"/><rect x="250" y="140" width="144" height="44" rx="4" class="r"/><text x="322" y="167" class="bg" text-anchor="middle" font-weight="600">Strategy report</text>
+        <rect x="130" y="150" width="34" height="34" class="a"/><rect x="164" y="166" width="34" height="18" class="m" opacity=".5"/><rect x="198" y="174" width="34" height="10" class="r"/>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Competitor intelligence</span><span class="id">Intelijen kompetitor</span></span>
+        <h3><span class="en">What customers say about a brand and its rivals</span><span class="id">Apa kata konsumen tentang brand dan pesaingnya</span></h3>
+        <p class="en">Clients needed evidence for their brand strategy. I built a pipeline that collects public posts and reviews from social media and marketplaces, scores their sentiment, and feeds a strategy report discussed with each client.</p>
+        <p class="id">Klien butuh bukti untuk strategi brand mereka. Saya membangun pipeline yang mengumpulkan postingan dan ulasan publik dari media sosial dan marketplace, mengukur sentimennya, lalu menjadikannya laporan strategi yang dibahas bersama klien.</p>
+        <div class="big"><div><strong>30+</strong><span class="en">clients served</span><span class="id">klien ditangani</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Automation flow from Meta Ads to spreadsheets to a dashboard, with a time bar">
+        <rect x="14" y="30" width="96" height="48" rx="6" class="a"/><text x="62" y="59" class="bg" text-anchor="middle" font-weight="600">Meta Ads</text>
+        <path d="M110 54 H146" class="sa" stroke-width="2"/><path d="M140 48 L148 54 L140 60" fill="none" class="sa" stroke-width="2"/>
+        <rect x="150" y="30" width="110" height="48" rx="6" class="a" opacity=".75"/><text x="205" y="51" class="bg" text-anchor="middle">Sheets +</text><text x="205" y="68" class="bg" text-anchor="middle">Apps Script</text>
+        <path d="M260 54 H296" class="sa" stroke-width="2"/><path d="M290 48 L298 54 L290 60" fill="none" class="sa" stroke-width="2"/>
+        <rect x="300" y="30" width="90" height="48" rx="6" class="r"/><text x="345" y="59" class="bg" text-anchor="middle" font-weight="600">Dashboard</text>
+        <text x="14" y="122" class="k" font-weight="600">Time to pull and export data</text>
+        <text x="14" y="152" class="m">Manual</text><rect x="90" y="138" width="290" height="20" class="m" opacity=".45"/>
+        <text x="14" y="184" class="m">Automated</text><rect x="90" y="170" width="15" height="20" class="a"/><text x="114" y="186" class="a" font-weight="600">~95% less</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Automation and KPIs</span><span class="id">Otomasi dan KPI</span></span>
+        <h3><span class="en">Ad reports that build themselves</span><span class="id">Laporan iklan yang jalan sendiri</span></h3>
+        <p class="en">Analysts exported Meta Ads data by hand for every client. I automated extraction and reporting so any brand connected to Meta Business Suite gets a filterable dashboard. I also designed the company KPI system, which is still in use, and trained staff on project-management tools.</p>
+        <p class="id">Analis mengekspor data Meta Ads secara manual untuk setiap klien. Saya mengotomasi penarikan data dan laporannya sehingga setiap brand yang terhubung ke Meta Business Suite punya dashboard yang bisa difilter. Saya juga merancang sistem KPI perusahaan yang masih dipakai, dan melatih staf memakai project-management tools.</p>
+        <div class="big"><div><strong>~95%</strong><span class="en">less data-pull time</span><span class="id">waktu tarik data dihemat</span></div><div><strong>~55</strong><span class="en">staff trained, managers included</span><span class="id">staf dilatih, termasuk manajer</span></div></div>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">PT Gawe Becik Nadhah Anugrah (GENAH) · 2023–2025</h3>
+  <div class="grid">
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Cohort retention heatmap">
+        <text x="20" y="22" class="k" font-weight="600">Customer cohorts, retention by month</text>
+        <g id="cohort"></g>
+        <text x="20" y="200" class="m" font-size="12">Darker = more customers returning</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Customer analytics and forecasting</span><span class="id">Analitik pelanggan dan forecasting</span></span>
+        <h3><span class="en">Selling again before the customer runs out</span><span class="id">Menawarkan lagi sebelum produk pelanggan habis</span></h3>
+        <p class="en">Using millions of transactions since 2020, I ran RFM, cohort and churn analysis on every recorded customer. Buying patterns revealed gift buyers and resellers, and purchase timing let us offer a repeat order before stock ran out at home. I also forecast revenue, returns and sales targets.</p>
+        <p class="id">Dari jutaan transaksi sejak 2020, saya menjalankan analisis RFM, cohort, dan churn pada semua pelanggan tercatat. Pola belanja memperlihatkan pembeli hadiah dan reseller, dan waktu pembelian membuat kami bisa menawarkan pembelian ulang sebelum stok pelanggan habis. Saya juga membuat forecast revenue, retur, dan target penjualan.</p>
+        <div class="big"><div><strong>&lt;20%</strong><span class="en">forecast error (MAPE)</span><span class="id">error forecast (MAPE)</span></div><div><strong>2020+</strong><span class="en">transaction history in MySQL</span><span class="id">riwayat transaksi di MySQL</span></div></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="vis"><svg viewBox="0 0 400 210" role="img" aria-label="Marketplace fees stepping up after each policy change, compared with a flat owned channel">
+        <text x="20" y="24" class="k" font-weight="600">Cost to sell, by channel</text>
+        <path class="l" d="M30 180H390"/>
+        <polyline points="30,140 110,140 110,118 200,118 200,96 290,96 290,70 390,70" fill="none" class="sr" stroke-width="3"/>
+        <polyline points="200,150 390,150" fill="none" class="sa" stroke-width="3" stroke-dasharray="7 5"/>
+        <g class="m" font-size="11"><circle cx="110" cy="118" r="5" class="r"/><circle cx="200" cy="96" r="5" class="r"/><circle cx="290" cy="70" r="5" class="r"/>
+        <text x="84" y="108">Policy 1</text><text x="174" y="86">Policy 2</text><text x="264" y="60">Policy 3</text></g>
+        <text x="300" y="92" class="r" font-size="12">Marketplaces</text>
+        <text x="270" y="170" class="a" font-size="12">Owned marketplace</text>
+        <text x="30" y="200" class="m" font-size="12">Time</text>
+      </svg></div>
+      <div class="body">
+        <span class="tag"><span class="en">Regulatory and pricing analysis</span><span class="id">Analisis regulasi dan pricing</span></span>
+        <h3><span class="en">Deciding to build our own sales channel</span><span class="id">Keputusan membangun channel penjualan sendiri</span></h3>
+        <p class="en">Marketplace platforms kept changing their fees and rules. I assessed each policy change against our margins, pricing and customer data, and the analysis informed management's decision to build an owned marketplace. I also supported pricing strategy and trained advertisers on A/B testing.</p>
+        <p class="id">Platform marketplace terus mengubah biaya dan aturannya. Saya menilai setiap perubahan kebijakan terhadap margin, harga, dan data pelanggan kami, dan analisis itu menjadi dasar keputusan manajemen untuk membangun marketplace sendiri. Saya juga mendukung strategi pricing dan melatih advertiser soal A/B testing.</p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+#experience{background:var(--pale)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--blue)}
+.tl li{position:relative;padding:0 0 30px 28px}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.tl li.now::before{background:var(--red);border-color:var(--red)}
+.tl .when{font-size:14px;color:var(--mute)}
+.tl h3{margin:2px 0 4px}
+.tl p{margin:0;max-width:72ch;font-size:16px}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2><span class="en">Experience</span><span class="id">Pengalaman</span></h2>
+  <ol class="tl">
+    <li class="now"><div class="when"><span class="en">Nov 2026 – present</span><span class="id">Nov 2026 – sekarang</span></div><h3>Business Analyst · Azarine Cosmetics</h3>
+      <p class="en">All SKUs across e-commerce, Modern Trade, General Trade and export markets. Weekly reports to the GM, monthly and quarterly to the CMO, quarterly to the CEO and Owner.</p>
+      <p class="id">Semua SKU di e-commerce, Modern Trade, General Trade, dan pasar ekspor. Laporan mingguan ke GM, bulanan dan kuartalan ke CMO, kuartalan ke CEO dan Owner.</p></li>
+    <li><div class="when">Jan – Oct 2026</div><h3>Marketing Data Analyst · Azarine Cosmetics</h3>
+      <p class="en">E-commerce marketing, ads, affiliate and every marketplace store: Shopee, TikTok Shop, Lazada and Tokopedia.</p>
+      <p class="id">Marketing e-commerce, iklan, afiliasi, dan semua toko marketplace: Shopee, TikTok Shop, Lazada, dan Tokopedia.</p></li>
+    <li><div class="when">Jan 2025 – Jan 2026</div><h3>Data Analyst · Qoar Creative Agency</h3>
+      <p class="en">Market and competitor analysis for 30+ clients, reporting automation, and the company KPI system.</p>
+      <p class="id">Analisis pasar dan kompetitor untuk 30+ klien, otomasi laporan, dan sistem KPI perusahaan.</p></li>
+    <li><div class="when">Nov 2023 – Jan 2025</div><h3>CoE Data Analyst &amp; IT Data Analyst · GENAH</h3>
+      <p class="en">Forecasting, customer analytics, marketplace policy analysis and pricing support; led the Metabase rollout.</p>
+      <p class="id">Forecasting, analitik pelanggan, analisis kebijakan marketplace, dan dukungan pricing; memimpin penerapan Metabase.</p></li>
+    <li><div class="when">Apr 2022 – Nov 2023</div><h3><span class="en">Researcher, UIN Sunan Ampel Surabaya · Freelance ML Engineer</span><span class="id">Peneliti, UIN Sunan Ampel Surabaya · Freelance ML Engineer</span></h3>
+      <p class="en">Price forecasting with ARIMA and LSTM, image classification, and data analysis for 7–8 faculty publications.</p>
+      <p class="id">Forecast harga dengan ARIMA dan LSTM, klasifikasi gambar, dan analisis data untuk 7–8 publikasi dosen.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.pub{border-top:2px solid var(--ink);padding-top:14px;margin-bottom:22px}
+.pub h3{font-size:19px;margin-bottom:6px}
+.pub p{margin:0;font-size:15px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--blue);color:var(--blue);border-radius:18px;padding:4px 14px;font-size:15px}
+.sk h3{font-size:17px;margin:0 0 10px}
+</style>
+<section class="band" id="research"><div class="wrap two">
+  <div>
+    <h2><span class="en">Research</span><span class="id">Riset</span></h2>
+    <div class="pub"><h3>Convolutional Neural Network (CNN) EfficientNet-B0 Model Architecture for Paddy Diseases Classification</h3>
+      <p><span class="en">IEEE conference, published on IEEE Xplore, 2023. Presenter.</span><span class="id">Konferensi IEEE, terbit di IEEE Xplore, 2023. Presenter.</span> <a href="https://ieeexplore.ieee.org/document/10330828" target="_blank" rel="noopener">IEEE Xplore</a></p></div>
+    <div class="pub"><h3>Sumbangsih Perangkat Lunak dalam Pengendalian Manajemen Proyek Perangkat Lunak</h3>
+      <p><span class="en">JATIM journal, Vol. 2 No. 2, 2021. Sole author.</span><span class="id">Jurnal JATIM, Vol. 2 No. 2, 2021. Penulis tunggal.</span> <a href="https://journal.uim.ac.id/index.php/jatim/article/view/1063" target="_blank" rel="noopener">Journal</a></p></div>
+    <p style="font-size:16px"><span class="en">B.Comp.Sc. (S.Kom), Information Systems, UIN Sunan Ampel Surabaya, 2019–2023. GPA 3.69, second-best graduate of the program.</span><span class="id">S.Kom Sistem Informasi, UIN Sunan Ampel Surabaya, 2019–2023. IPK 3,69, lulusan terbaik kedua program studi.</span></p>
+  </div>
+  <div class="sk">
+    <h2><span class="en">Skills</span><span class="id">Keahlian</span></h2>
+    <h3><span class="en">Analysis</span><span class="id">Analisis</span></h3>
+    <ul class="chips"><li>Market &amp; competitor research</li><li>Demand &amp; price forecasting</li><li>Statistics</li><li>Business cases</li><li>Pricing</li><li>Regulatory impact</li><li>RFM · cohort · churn</li></ul>
+    <h3>Tools</h3>
+    <ul class="chips"><li>Excel</li><li>Google Sheets + Apps Script</li><li>SQL (MySQL)</li><li>BigQuery</li><li>Python</li><li>Power BI</li><li>Tableau</li><li>Looker Studio</li><li>Metabase</li></ul>
+    <h3><span class="en">Certifications</span><span class="id">Sertifikasi</span></h3>
+    <ul class="chips"><li>K3 Umum</li><li>BNSP Data Management Staff</li><li>BNSP Database Administrator</li><li>Machine Learning Engineer, Pro5.ai</li></ul>
+  </div>
+</div></section>
+
+<style>
+#contact{background:#4f6a84;color:#fff}
+#contact h2{color:#fff}
+#contact p{max-width:60ch;margin:0 0 24px;color:#e6eef8}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.ct a{display:block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:14px 18px;color:#fff;text-decoration:none}
+.ct a:hover{background:rgba(255,255,255,.2)}
+.ct small{display:block;font-size:14px;color:#cfdcee}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <h2><span class="en">Let's talk</span><span class="id">Mari berdiskusi</span></h2>
+  <p class="en">Open to business and market analyst roles. Based in Surabaya, East Java.</p>
+  <p class="id">Terbuka untuk posisi business analyst dan market analyst. Berdomisili di Surabaya, Jawa Timur.</p>
+  <div class="ct">
+    <a href="mailto:wafiyulahdi8@gmail.com"><small>Email</small>wafiyulahdi8@gmail.com</a>
+    <a href="https://wa.me/6282140799829" target="_blank" rel="noopener"><small>WhatsApp</small>+62 821-4079-9829</a>
+    <a href="https://www.linkedin.com/in/wafiyul-ahdi-4499311a4" target="_blank" rel="noopener"><small>LinkedIn</small>wafiyul-ahdi-4499311a4</a>
+    <a href="https://github.com/wafiyulahdi-port" target="_blank" rel="noopener"><small>GitHub</small>wafiyulahdi-port</a>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 M. Wafiyul Ahdi</div></footer>
+
+<script>
+{
+  const root = document.documentElement, btn = document.getElementById('lang');
+  const set = (l) => {
+    root.classList.toggle('id', l === 'id');
+    root.lang = l;
+    btn.innerHTML = l === 'id' ? '<span style="opacity:.5">EN</span> · ID' : 'EN · <span style="opacity:.5">ID</span>';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  };
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  set(saved === 'id' ? 'id' : 'en');
+  btn.addEventListener('click', () => set(root.classList.contains('id') ? 'en' : 'id'));
+
+  const g = document.getElementById('cohort');
+  if (g) {
+    let s = '';
+    for (let r = 0; r < 6; r++) {
+      s += `<text x="20" y="${52 + r * 23}" class="m" font-size="11">C${r + 1}</text>`;
+      for (let c = 0; c < 8 - r; c++) {
+        const v = Math.max(0.08, 0.95 * Math.exp(-c * 0.32) - r * 0.02);
+        s += `<rect x="${52 + c * 41}" y="${38 + r * 23}" width="38" height="20" rx="2" class="a" opacity="${v.toFixed(2)}"/>`;
+      }
+    }
+    g.innerHTML = s;
+  }
+}
+</script>
+</body>
+</html>
